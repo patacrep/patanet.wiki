@@ -9,10 +9,9 @@ Pas grand chose pour le moment.
 * L'affichage des chants à l'adresse (http://server.loc/chants/auteur/chant/)
 
 ## Sont en cours d'implémentation
-* Le stockage des fichiers *.sg et *.sb dans un dépot git. Il reste à
+* Le stockage des fichiers *.sg et *.sb dans un dépot git. Il reste à :
     * Charger les fichiers pour l'affichage
     * Sauver les fichiers après l'édition/ajout via un formulaire web
-* 
 
 ## Sont à implémenter
 
