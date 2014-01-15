@@ -20,6 +20,8 @@ Il s'agirait donc de compléter l'existant avec une application web faisant l'é
   * choix des index
 * Génération d'un fichier PDF que l'utilisateur peut imprimer, partager, ...
 
+Le travail à faire est récapitulé sur la page [[Status]]
+
 # Premiers choix d'architecture
 
 * la base de référence des chants est dans un dépôt git, clone de celui existant chez [patacrep](http://www.patacrep.com/en/index.php).
