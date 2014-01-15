@@ -12,14 +12,16 @@ Il s'agirait donc de compléter l'existant avec une application web faisant l'é
 
 * identification des utilisateurs
 * choix des chants à inclure dans le carnet de chants
-  * recherche par titre, artiste
+  * recherche par titre, artiste, contenu
 * tri des chants
   * éventuellement des sections thématiques
 * choix des options de mise en page
   * taille, orientation, ...
   * choix des index
 * Génération d'un fichier PDF que l'utilisateur peut imprimer, partager, ...
+
 # Premiers choix d'architecture
+
 * la base de référence des chants est dans un dépôt git, clone de celui existant chez [patacrep](http://www.patacrep.com/en/index.php).
   * la base de chants reste ainsi commune avec le projet existant
   * la gestion de version des chants est assurée
