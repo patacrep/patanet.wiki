@@ -6,7 +6,7 @@ Cette page récapitule ce qui fonctionne, est en cours d'implémentation ou est 
 Pas grand chose pour le moment.
 
 * La zone d'administration (http://server.loc/admin/)
-* L'affichage des chants à l'adresse (http://server.loc/chants/<auteur>/<chant>/)
+* L'affichage des chants à l'adresse (http://server.loc/chants/auteur/chant/)
 
 ## Sont en cours d'implémentation
 * Le stockage des fichiers *.sg et *.sb dans un dépot git. Il reste à
