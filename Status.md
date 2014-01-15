@@ -11,4 +11,4 @@ Le stockage des fichiers *.sb dans un dépot git
 
 ## Sont à implémenter
 
-Toutes les autres fonctions décrites sur la page [[wiki home]]
+Toutes les autres fonctions décrites sur la page [[home]]
