@@ -12,6 +12,7 @@ Pas grand chose pour le moment.
 * Le stockage des fichiers *.sg et *.sb dans un dépot git. Il reste à :
     * Charger les fichiers pour l'affichage
     * Sauver les fichiers après l'édition/ajout via un formulaire web
+    * Interagir avec git : pull, commit et push
 
 ## Sont à implémenter
 
