@@ -14,6 +14,17 @@ Pas grand chose pour le moment.
     * Sauver les fichiers après l'édition/ajout via un formulaire web
     * Interagir avec git : pull, commit et push
 
-## Sont à implémenter
+## Proposition de feuille de route
+1. Gestion des utilisateurs (register/login/recover mdp) et des rôles (visiteur, utilisateur, modérateur, admin)
+2. Gestion des recueils (*.sb) et compilation en pdf
+3. Mise en bdd des artistes + titres pour implémenter une recherche
+4. Ajout / modification des chants (*.sg)
+5. Suivis des changements des chants (avec git commit / pull)
 
-Toutes les autres fonctions décrites sur la page [[home]]
+### Autres developpements
+* personnaliser les options de compilation (page d'accueil, orientation format, index)
+* rechercher parmi les paroles
+* visualisation en ligne des chants avec les accords (transformation du .sb en html)
+* gestion des droits d'accès et des partages
+* section dans les recueils
+* ...
