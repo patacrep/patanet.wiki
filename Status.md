@@ -5,7 +5,7 @@ Cette page récapitule ce qui fonctionne, est en cours d'implémentation ou est 
 ## Fonctionne
 Pas grand chose pour le moment.
 
-* La zone d'administration (http://server.loc/admin/)
+* La zone d'administration (http://server.loc/admin/ : admin, admin)
 * L'affichage des chants à l'adresse (http://server.loc/chants/auteur/chant/)
 
 ## Sont en cours d'implémentation
