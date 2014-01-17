@@ -16,13 +16,13 @@ Pas grand chose pour le moment.
     * Interagir avec git : pull, commit et push
 
 ## Proposition de feuille de route
-[ ] Gestion des utilisateurs (register/login/recover mdp) et des groupes (modérateur, admin)
-[ ] Import des chants existant (ou au moins 50 d'entre aux), avec mise en bdd des artistes + titres
-[ ] Gestion des recueils (*.sb) depuis l'application web
-[ ] Compilation en pdf 
-[ ] Implémenter une recherche
-[ ] Ajout / modification des chants (*.sg) depuis l'interface web
-[ ] Suivis des changements des chants (avec git commit / pull)
+- Gestion des utilisateurs (register/login/recover mdp) et des groupes (modérateur, admin)
+- Import des chants existant (ou au moins 50 d'entre aux), avec mise en bdd des artistes + titres
+- Gestion des recueils (*.sb) depuis l'application web
+- Compilation en pdf 
+- Implémenter une recherche
+- Ajout / modification des chants (*.sg) depuis l'interface web
+- Suivis des changements des chants (avec git commit / pull)
 
 ### Autres développements
 * personnaliser les options de compilation (page d'accueil, orientation format, index)
