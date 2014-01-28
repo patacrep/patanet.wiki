@@ -8,10 +8,10 @@ Cette page récapitule ce qui fonctionne, est en cours d'implémentation ou est 
 * L'affichage des chants à l'adresse (http://server.loc/chants/auteur/chant/)
 * L'affichage de listes de chants par auteurs et de liste d'auteurs
 * Gestion des utilisateurs : login, logout, changer de mdp, recover mdp et inscription.
+- Import des chants existant, avec mise en bdd des artistes + titres
 
 ## Proposition de feuille de route
 - Gestion des utilisateurs (register/login/recover mdp) et des groupes (modérateur, admin)
-- Import des chants existant, avec mise en bdd des artistes + titres
 - Gestion des recueils (*.sb) depuis l'application web
 - Compilation en pdf 
 - Implémenter une recherche
