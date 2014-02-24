@@ -22,6 +22,9 @@ Cette page récapitule ce qui fonctionne, est en cours d'implémentation ou est 
 
 * Information de l'utilisateur sur la génération des PDFs [#38](../issues/38)
 * Téléchargement du PDF [#39](../issues/39)
+* Suppression des PDFs après un certain temps [#40](../issues/40)
+* Déploiement
+* Tests
 
 ### Autres développements ultérieurs
 * Gestion des groupes (modérateur, admin) et des permissions (voir [#33](../issues/33))
