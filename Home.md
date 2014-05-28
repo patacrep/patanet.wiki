@@ -19,5 +19,5 @@ Songbook-web is a website interface to the [songbook](http://www.patacrep.com/en
 # Installation
 
 To install and use this application, you should follow the instructions in the corresponding pages: 
-* [[development installation]]
-* [[deployment installation]]
+* [[Development installation]]
+* [[Deploying the app]]
