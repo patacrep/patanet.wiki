@@ -1,11 +1,11 @@
 Be sure you have Python 2.7 and pip installed. Then run `pip install -r Requirements.txt`. Allow external package installation if needed.
 
-Download and install the [compilation engine](http://github.com/patacrep/songbook-core/) and its dependencies: pdflatex (the TeXLive or MikTeX versions should be better), [lilypond](http://www.lilypond.org/) and [plasTex](http://sourceforge.net/projects/plastex/files/).
+Download and install the [compilation engine](http://github.com/patacrep/patacrep/) and its dependencies: pdflatex (the TeXLive or MikTeX versions should be better), [lilypond](http://www.lilypond.org/) and [plasTex](http://sourceforge.net/projects/plastex/files/).
 
 ## Setup
 
 1. Make a copy of `Songbook_web/local_settings.sample.py` to `Songbook_web/local_settings.py`.
-2. This software use a song repository to build songbooks. You may find one [here](http://github.com/patacrep/songbook-data/). Set the `SONGS_LIBRARY_DIR` value in `local_settings.py` to point to this repository: 
+2. This software use a song repository to build songbooks. You may find one [here](http://github.com/patacrep/patadata/). Set the `SONGS_LIBRARY_DIR` value in `local_settings.py` to point to this repository: 
 ```Python
 SONGS_LIBRARY_DIR = '/PATH/TO/THE/MAIN/SONGS/REPOSITORY/
 ```
