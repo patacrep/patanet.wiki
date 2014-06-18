@@ -1,6 +1,6 @@
 # Presentation
 
-Patanet is a website interface to the [songbook](http://www.patacrep.com/en/index.php) software, allowing users to select songs in a database, and join them in a great quality songbook, rendrered with LaTeX and Lilypond.
+Patanet is a website interface to the [patacrep](http://www.patacrep.com/en/index.php) software, allowing users to select songs in a database, and join them in a great quality songbook, rendrered with LaTeX and Lilypond.
 
 # Functionalities 
 
