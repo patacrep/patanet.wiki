@@ -13,7 +13,7 @@ As for a development installation, you can now initialise the database
 
 ### Background workers
 
-You should find a way to launch the PDF generation process in the background. The [songbook_bg_tasks_worker](https://github.com/patacrep/songbook-web/blob/master/scripts/songbook_bg_tasks_worker.sh) script can be used for this purpose.
+You should find a way to launch the PDF generation process in the background. The [songbook_bg_tasks_worker](https://github.com/patacrep/patanet/blob/master/scripts/songbook_bg_tasks_worker.sh) script can be used for this purpose.
 
 ### Specific issues
 
