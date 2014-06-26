@@ -9,7 +9,7 @@ Download and install the [compilation engine](http://github.com/patacrep/patacre
 ```Python
 SONGS_LIBRARY_DIR = '/PATH/TO/THE/MAIN/SONGS/REPOSITORY/
 ```
-3. Initialise the DB with: `./manage.py syncdb --migrate`, and answer 'no' to the super-user creation. Once the table has been installed, run `./manage.py createsuperuser` to create the first super-user.
+3. Initialise the DB with: `./manage.py syncdb --migrate`
 4. You can now import then the songs from the repository to the database with: `./manage.py importsongs`
 
 You may also want to set up the site name/domain from the administration zone.
