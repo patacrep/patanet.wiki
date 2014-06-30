@@ -8,7 +8,8 @@ Some specific steps are listed here:
 * Set the database connection informations in `local_settings.py`
 
 As for a development installation, you can now initialise the database
-* `python manage.py syncdb --migrate`, and answer 'no' to the super-user creation. Once the table has been installed, run `python manage.py createsuperuser` to create the first super-user.
+* `python manage.py syncdb --migrate`
+* make sure your locale is not "C", this may cause a failure during songs import
 * import the songs from the repository to the database with: ` python manage.py importsongs`
 
 ### Background workers
