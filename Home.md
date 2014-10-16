@@ -15,9 +15,3 @@ Patanet is a website interface to the [patacrep](http://www.patacrep.com/en/inde
 * Possibility for the users to add and modify songs
 * Add and change images and lilypond musicsheet
 
-
-# Installation
-
-To install and use this application, you should follow the instructions in the corresponding pages: 
-* [[Development installation]]
-* [[Deploying the app]]
