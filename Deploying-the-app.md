@@ -8,7 +8,7 @@ Some specific steps are listed here:
 * Set the database connection informations in `local_settings.py`
 
 As for a development installation, you can now initialise the database
-* `python manage.py syncdb --migrate`
+* `python manage.py migrate`
 * make sure your locale is not "C", this may cause a failure during songs import
 * import the songs from the repository to the database with: ` python manage.py importsongs`
 
